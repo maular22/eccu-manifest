@@ -2,7 +2,7 @@
   "signed": {
     "type": "eccu-endpoints",
     "spec": 1,
-    "version": 3,
+    "version": 4,
     "environment": "qa",
     "epoch": 1,
     "active": {
@@ -26,19 +26,19 @@
       "qa-2026-c",
       "qa-2026-d"
     ],
-    "issuedAt": "2026-12-15T17:08:00Z",
-    "expiresAt": "2027-01-14T17:08:00Z"
+    "issuedAt": "2026-12-27T19:00:00Z",
+    "expiresAt": "2027-01-26T19:00:00Z"
   },
   "signatures": [
     {
       "keyId": "qa-2026-e",
       "alg": "Ed25519",
-      "sig": "H8nlYqr7iB9BmRDXGuwEdkcP4yB8szgVfNL21Y5QexjfeGpr0yK8MSQA-0YoxQZf8P0aVVQIkUu2qG3pZOA8BA"
+      "sig": "Q0X4nT3zFPOS4N_tMLDm4rGrskMznBI7w6Ntwcdl545M2nj7NlalcpoAfGXlC3SleurBIOwaVDwaUBUoui0uBA"
     },
     {
       "keyId": "qa-2026-f",
       "alg": "Ed25519",
-      "sig": "zqHpSWoat0vlqNkxIZi57JE8RHTFFTIBPbryCqO7AnV9oRIfFQoomfwhnp0e3NDEJsOCasV6OFppgBuhbGlDBA"
+      "sig": "GqYnsAhEVl1f8_CQwb2RQZ-VZ8p5XA6cB5YUgV3v4DxxDoXBgsVb3KzuH_gBR4PCdRvt2wYRfM3kXwLuyFPcAA"
     }
   ]
 }
